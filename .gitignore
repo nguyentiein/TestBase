@@ -16,3 +16,4 @@
 
 ## Chặn thư mục chứa thư viện NuGet
 packages/
+/BhnBusinessLogic/obj/Debug/net6.0
