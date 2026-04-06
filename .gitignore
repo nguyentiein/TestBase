@@ -1,0 +1,18 @@
+﻿## Chặn các thư mục tạm của Visual Studio
+.vs/
+[Bb]in/
+[Ob]j/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Chặn các file build của .NET
+*.exe
+*.dll
+*.pdb
+*.cache
+*.log
+
+## Chặn thư mục chứa thư viện NuGet
+packages/
