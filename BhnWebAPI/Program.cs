@@ -11,6 +11,7 @@ using System;
 
 static IEdmModel GetEdmModel()
 {
+
     ODataConventionModelBuilder builder = new ODataConventionModelBuilder();
     
     return builder.GetEdmModel();
